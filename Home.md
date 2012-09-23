@@ -10,9 +10,8 @@ This utility provides a simple yet effective  Finite State Machine implementatio
 ## Status
 Production - [Version 1.2](https://github.com/PureMVC/puremvc-haxe-util-statemachine/blob/master/version.txt)
 
-## PureMVC Demos
+## PureMVC Demos Using This Utility
 * [Stopwatch](https://github.com/PureMVC/puremvc-haxe-demo-stopwatch/wiki)
-
 
 ## Platforms / Technologies
 * [Haxe](http://en.wikipedia.org/wiki/Haxe)
